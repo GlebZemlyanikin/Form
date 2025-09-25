@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "axios": "^1.12.2",
+    "react-hook-form": "^7.63.0",
+    "react-input-mask": "^2.0.4",
+    "react-router-dom": "^7.9.2",
+    "yup": "^1.7.1"
+  }
+}
